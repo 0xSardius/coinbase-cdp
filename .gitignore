@@ -1,0 +1,5 @@
+# Large reference files (optional - included locally for reference)
+llms-full.txt
+
+# Claude local settings
+.claude/
